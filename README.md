@@ -16,7 +16,7 @@
 
 ### 👤 Personal Information
 
-| Personal Information |
+| Field | Details |
 | :--- | :--- |
 | **🎓 Full Name** | **Than Khanh Linh** |
 | **🆔 Student ID** | **2211110217** |
