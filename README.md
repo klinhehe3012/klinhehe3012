@@ -2,44 +2,44 @@
   <img src="header.png" width="100%" alt="Economics & Data Science Banner" />
 </div>
 
-<h1 align="center">Xin chào, tôi là Thân Khánh Linh 👋</h1>
+<h1 align="center">Hello, I am Than Khanh Linh 👋</h1>
 
 <div align="center">
 
   **Economics Student 🏛️ | Data Science Enthusiast 🐍 | Market Analyst 📈**
 
-  *Tôi dùng dữ liệu để kể những câu chuyện về Kinh tế.*
+  *I use data to tell stories about Economics.*
 
 </div>
 
 ---
 
-### 👤 Thông tin cá nhân (Personal Information)
+### 👤 Personal Information
 
-| Thông tin cá nhân |
+| Personal Information |
 | :--- | :--- |
-| **🎓 Họ và tên** | **Thân Khánh Linh** |
-| **🆔 Mã sinh viên** | **2211110217** |
+| **🎓 Full Name** | **Than Khanh Linh** |
+| **🆔 Student ID** | **2211110217** |
 | **📧 Email** | k61.2211110217@ftu.edu.vn |
-| **📱 Số điện thoại** | 0828656466 |
+| **📱 Phone Number** | 0828656466 |
 
 ---
 
-### 🧐 Giới thiệu (About Me)
+### 🧐 About Me
 
-Tôi là sinh viên năm **[NĂM HỌC]** chuyên ngành **Kinh tế / Tài chính** tại **FTU**. 
+I am a **third-year** student majoring in **Economics / Finance** at **FTU**.
 
-Khác với những nhà kinh tế học truyền thống, tôi đam mê việc áp dụng **Python** và **Khoa học dữ liệu** để phân tích các biến động thị trường, mô hình hóa tài chính và tối ưu hóa ra quyết định. Tôi tin rằng sự kết hợp giữa tư duy kinh tế cổ điển và công cụ hiện đại là chìa khóa để giải quyết các bài toán phức tạp.
+Unlike traditional economists, I am passionate about applying **Python** and **Data Science** to analyze market fluctuations, perform financial modeling, and optimize decision-making. I believe that the combination of classical economic thinking and modern tools is the key to solving complex problems.
 
-* 🔭 Tôi đang nghiên cứu về: **Khoa học dữ liệu**
-* 🌱 Tôi đang học sâu hơn về: **Machine Learning & Financial Modeling**.
-* 👯 Tôi sẵn sàng hợp tác trong các dự án về: **Data Analysis, Python Automation**.
+* 🔭 I am currently working on: **Data Science**
+* 🌱 I am currently learning more about: **Machine Learning & Financial Modeling**.
+* 👯 I am looking to collaborate on: **Data Analysis, Python Automation**.
 
 ---
 
 ### 🛠️ Technology Stack & Tools
 
-Tôi sử dụng các công cụ này để phân tích dữ liệu và mô hình hóa kinh tế:
+I use these tools for data analysis and economic modeling:
 
 <div align="center">
 
@@ -79,5 +79,5 @@ Tôi sử dụng các công cụ này để phân tích dữ liệu và mô hìn
 </div>
 ---
 <div align="center">
-  <i>"Trong kinh tế học, hy vọng và niềm tin cùng tồn tại với lòng tham và sự thờ ơ."</i>
+  <i>"In economics, hope and faith coexist with greed and indifference."</i>
 </div>
